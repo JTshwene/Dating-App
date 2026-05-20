@@ -21,14 +21,14 @@ const PAYMENT_METHODS = [
     name: 'Orange Money',
     color: 'from-orange-500 to-amber-500',
     icon: '🟠',
-    description: 'Pay via Orange Money mobile wallet',
+    description: 'Pay via Orange Botswana mobile money',
   },
   {
     id: 'myzaka' as PaymentMethod,
-    name: 'Myzaka',
+    name: 'MyZaka',
     color: 'from-yellow-500 to-orange-500',
     icon: '💛',
-    description: 'Pay via Myzaka mobile payment',
+    description: 'Pay via MTN MyZaka mobile money',
   },
   {
     id: 'smega' as PaymentMethod,
@@ -186,12 +186,15 @@ export default function PaymentModal({ isOpen, onClose }: PaymentModalProps) {
                       <Phone size={14} />
                       Phone Number
                     </label>
-                    <Input
-                      type="tel"
-                      placeholder="e.g. 6XX XXX XXX"
-                      value={phone}
-                      onChange={(e) => setPhone(e.target.value)}
-                    />
+                    <div className="flex items-center gap-2">
+                      <span className="rounded-2xl border border-white/10 bg-white/5 px-3 py-3 text-white/60 text-sm flex-shrink-0">+267</span>
+                      <Input
+                        type="tel"
+                        placeholder="71 XXX XXXX"
+                        value={phone}
+                        onChange={(e) => setPhone(e.target.value)}
+                      />
+                    </div>
                     <p className="text-white/30 text-xs mt-1">
                       You will receive a confirmation prompt on this number
                     </p>

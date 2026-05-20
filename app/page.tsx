@@ -26,7 +26,7 @@ export default function LandingPage() {
             </span>
           </h1>
           <p className="text-white/60 text-lg mb-12 max-w-sm mx-auto">
-            Connect with amazing people near you. Swipe, match, and chat your way to meaningful connections.
+            Botswana&apos;s dating app. Connect with amazing people across Gaborone, Francistown, Maun and beyond.
           </p>
 
           <div className="flex flex-col gap-4 max-w-xs mx-auto">

@@ -50,7 +50,7 @@ const DEMO_USER: Profile = {
   bio: 'Just exploring this awesome app!',
   interests: ['Travel', 'Coffee', 'Music'],
   photos: ['https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80'],
-  location: 'Douala, Cameroon',
+  location: 'Gaborone, Botswana',
   looking_for: 'female',
   is_premium: false,
   premium_until: null,

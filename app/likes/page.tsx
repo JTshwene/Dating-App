@@ -67,7 +67,7 @@ export default function LikesPage() {
                   <Crown size={18} className="mr-2" />
                   Unlock Premium — P3/mo
                 </Button>
-                <p className="text-white/30 text-xs mt-3">Pay with Orange Money, Myzaka, or Smega</p>
+                <p className="text-white/30 text-xs mt-3">Pay with Orange Money, MTN MyZaka, or Smega</p>
               </div>
             </motion.div>
           </div>

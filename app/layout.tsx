@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Sparq — Find Your Match',
-  description: 'Modern dating app to find meaningful connections',
+  description: 'Botswana\'s dating app — connect with people in Gaborone, Francistown, Maun and beyond',
   manifest: '/manifest.json',
 }
 

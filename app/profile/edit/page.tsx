@@ -86,7 +86,7 @@ export default function EditProfilePage() {
         {/* Location */}
         <div>
           <label className="block text-white/50 text-xs font-semibold uppercase tracking-wider mb-2">Location</label>
-          <Input value={location} onChange={(e) => setLocation(e.target.value)} placeholder="e.g. Douala, Cameroon" />
+          <Input value={location} onChange={(e) => setLocation(e.target.value)} placeholder="e.g. Gaborone, Botswana" />
         </div>
 
         {/* Interests */}
